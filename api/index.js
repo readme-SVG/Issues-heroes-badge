@@ -1,10 +1,9 @@
 import { renderBadge, renderErrorBadge } from '../lib/badge-svg.js';
-import { loadPatternIndex } from '../lib/dictionaries.js';
+import { canModerate, loadPatternIndex } from '../lib/dictionaries.js';
 import { selectBadgeEntries } from '../lib/entries.js';
-import { fetchGitHubJson, GitHubRequestError } from '../lib/github.js';
+import { fetchGitHubJson, GitHubRequestError, repositoryIssuesPath } from '../lib/github.js';
 import { readTarget } from '../lib/query.js';
 
-const ISSUES_PER_PAGE = 100;
 const CACHE_SECONDS = 60;
 
 function sendSvg(res, status, body, { cacheSeconds = null } = {}) {
@@ -27,14 +26,15 @@ function sendSvg(res, status, body, { cacheSeconds = null } = {}) {
  * Renders the heroes board as an animated SVG badge.
  *
  * `GET /api?user=<owner>&repo=<name>`; both parameters are optional and fall
- * back to the repository this project ships for. Every failure is rendered as an
- * error badge, so an embedded image never turns into a broken icon, and
+ * back to the repository this project ships for. GitHub failures are rendered as
+ * an error badge, so an embedded image never turns into a broken icon, and
  * `/api/health` reports the same state as JSON for whoever operates the deploy.
  */
 export default async function handler(req, res) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.setHeader('Allow', 'GET, HEAD');
     res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
     res.status(405).json({ error: 'Method Not Allowed' });
     return;
   }
@@ -42,15 +42,17 @@ export default async function handler(req, res) {
   const { owner, repo } = readTarget(req.query);
 
   try {
-    const issues = await fetchGitHubJson(
-      `/repos/${owner}/${repo}/issues` +
-        `?state=all&sort=created&direction=desc&per_page=${ISSUES_PER_PAGE}`,
-    );
+    const [issues, patterns] = await Promise.all([
+      fetchGitHubJson(repositoryIssuesPath(owner, repo)),
+      loadPatternIndex(),
+    ]);
 
     if (!Array.isArray(issues)) throw new GitHubRequestError('Unexpected issues payload');
 
-    const patterns = await loadPatternIndex();
-    const entries = selectBadgeEntries(issues, { isBanned: (name) => patterns.matches(name) });
+    // Keep the SVG available, but never publish unchecked names during an outage.
+    const entries = selectBadgeEntries(issues, {
+      isBanned: (name) => !canModerate(patterns) || patterns.matches(name),
+    });
 
     sendSvg(res, 200, renderBadge(entries), { cacheSeconds: CACHE_SECONDS });
   } catch (error) {

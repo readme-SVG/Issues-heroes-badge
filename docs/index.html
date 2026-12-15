@@ -59,13 +59,13 @@
             >
             <p id="preview-error" class="preview-error" hidden>
                 The badge did not load. Open
-                <a href="https://issues-heroes-badge-zeta.vercel.app/api/health">/api/health</a>
+                <a data-endpoint="/api/health" href="https://issues-heroes-badge-zeta.vercel.app/api/health">/api/health</a>
                 to see which dependency is failing.
             </p>
             <p class="endpoints">
-                Badge <a href="https://issues-heroes-badge-zeta.vercel.app/api">/api</a>
-                · alias <a href="https://issues-heroes-badge-zeta.vercel.app/badge">/badge</a>
-                · health <a href="https://issues-heroes-badge-zeta.vercel.app/api/health">/api/health</a>
+                Badge <a data-endpoint="/api" href="https://issues-heroes-badge-zeta.vercel.app/api">/api</a>
+                · alias <a data-endpoint="/badge" href="https://issues-heroes-badge-zeta.vercel.app/badge">/badge</a>
+                · health <a data-endpoint="/api/health" href="https://issues-heroes-badge-zeta.vercel.app/api/health">/api/health</a>
             </p>
         </section>
     </main>
@@ -77,14 +77,32 @@
         const input = document.getElementById('issue-title');
         const button = document.getElementById('validate');
         const output = document.getElementById('result');
+        const badge = document.getElementById('live-badge');
+
+        if (!location.hostname.endsWith('.github.io')) {
+            badge.src = '/api?user=readme-SVG&repo=Issues-heroes-badge';
+            document.querySelectorAll('[data-endpoint]').forEach((link) => {
+                link.href = link.dataset.endpoint;
+            });
+        }
 
         // The preview is the cheapest way to notice a broken deploy: an image that
         // fails to load is reported in words instead of as an empty box.
-        document.getElementById('live-badge').addEventListener('error', () => {
+        badge.addEventListener('error', () => {
             document.getElementById('preview-error').hidden = false;
+        });
+        badge.addEventListener('load', () => {
+            document.getElementById('preview-error').hidden = true;
         });
 
         let requestId = 0;
+
+        input.addEventListener('input', () => {
+            requestId += 1;
+            button.disabled = false;
+            button.textContent = 'Validate';
+            output.hidden = true;
+        });
 
         function render(state, lines) {
             output.hidden = false;

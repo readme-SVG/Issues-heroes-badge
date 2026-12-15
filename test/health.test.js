@@ -60,6 +60,7 @@ describe('summarizeRateLimit', () => {
     assert.equal(summarizeRateLimit({}), null);
     assert.equal(summarizeRateLimit({ resources: {} }), null);
     assert.equal(summarizeRateLimit(undefined), null);
+    assert.equal(summarizeRateLimit({ resources: { core: { limit: 60, reset: Number.MAX_VALUE } } }).resetAt, null);
   });
 });
 
@@ -105,7 +106,7 @@ describe('collectHealth', () => {
     assert.deepEqual(github.paths, ['/rate_limit', ISSUES_PATH]);
   });
 
-  test('flags moderation that silently degraded', async () => {
+  test('flags unavailable moderation without breaking badge availability', async () => {
     const report = await collectHealth(TARGET, {
       fetchJson: fakeGitHub().fetchJson,
       loadPatterns: loadedPatterns(0),
@@ -172,5 +173,41 @@ describe('collectHealth', () => {
 
     assert.deepEqual(report.github.token, { configured: true, source: 'GITHUB_TOKEN' });
     assert.equal(JSON.stringify(report).includes('ghp_super_secret_value'), false);
+  });
+
+  test('treats a malformed quota as unhealthy and sanitises arbitrary errors', async () => {
+    delete process.env.GH_TOKEN;
+    process.env.GITHUB_TOKEN = 'ghp_hidden';
+    const report = await collectHealth(TARGET, {
+      fetchJson: async (path) => {
+        if (path === '/rate_limit') return {};
+        throw new Error('failure at https://example.test/private Bearer ghp_hidden');
+      },
+      loadPatterns: loadedPatterns(5),
+    });
+    assert.equal(report.github.ok, false);
+    assert.equal(report.issues.ok, false);
+    assert.equal(JSON.stringify(report).includes('ghp_hidden'), false);
+    assert.equal(JSON.stringify(report).includes('https://example.test'), false);
+
+    const unusual = await collectHealth(TARGET, {
+      fetchJson: async (path) => {
+        if (path === '/rate_limit') throw Object.create(null);
+        throw new Error('unexpected ghp_unconfigured');
+      },
+      loadPatterns: loadedPatterns(5),
+    });
+    assert.deepEqual(unusual.errors, ['github: Unknown error', 'issues: unexpected [redacted]']);
+  });
+
+  test('withholds entries when dictionary coverage is incomplete', async () => {
+    const report = await collectHealth(TARGET, {
+      fetchJson: fakeGitHub().fetchJson,
+      loadPatterns: async () => ({ size: 10, complete: false, matches: () => false }),
+    });
+    assert.equal(report.ok, true);
+    assert.equal(report.degraded, true);
+    assert.equal(report.issues.accepted, 0);
+    assert.deepEqual(report.errors, ['dictionaries: some moderation dictionaries could not be loaded']);
   });
 });

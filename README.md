@@ -14,7 +14,7 @@
 A serverless logging-style visualization library that converts validated GitHub issue activity into a live animated SVG badge for README dashboards and community telemetry.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/)
 [![GitHub API](https://img.shields.io/badge/Data-GitHub%20Issues-181717?style=for-the-badge&logo=github)](https://docs.github.com/en/rest/issues/issues)
 
@@ -89,15 +89,15 @@ A serverless logging-style visualization library that converts validated GitHub 
 │   ├── patterns.js              # Wildcard matcher (`*`, `+`, `&&`) without backtracking
 │   ├── query.js                 # `?user=&repo=` parsing shared by both endpoints
 │   └── xml.js                   # XML escaping for user-supplied text
-├── docs/                        # Static validator page (GitHub Pages and the deployment root)
-├── scripts/
-│   └── dev-server.mjs           # Dependency-free local runtime (`npm run dev`)
-├── test/                        # Unit tests for the parsing, matching and rendering layers
+├── docs/                        # Static validator and portable validation primitives
+├── scripts/                     # Local runtime and testable workflow automation
+├── test/                        # Node.js and Python tests for the validation pipeline
 ├── banned-words/                # Local word lists (reference/data assets)
 ├── trigger action/              # Workflow automation for AI-assisted issue reports
 ├── vercel.json                  # Routes: `/`, `/badge`, `/health` and the two functions
 ├── LICENSE
 ├── package.json
+├── requirements.txt             # Pinned Python automation dependencies
 └── README.md
 ```
 
@@ -131,8 +131,9 @@ flowchart TD
 
 ### Prerequisites
 
-- Node.js `>=18`
+- Node.js `>=20` (CI uses Node.js 24)
 - npm `>=9`
+- Python `>=3.11` for the workflow automation tests
 - A GitHub repository with issues enabled
 - (Recommended) GitHub token for higher API rate limits
 - (Optional) Vercel account for hosted deployment
@@ -156,6 +157,8 @@ runner — no extra dependencies are required.
 ```bash
 npm ci
 npm test
+python -m pip install -r requirements.txt
+python -m unittest discover -s test -p 'test_*.py'
 ```
 
 The suite exercises the issue-title grammar, the pattern engine (including
@@ -248,8 +251,9 @@ curl -s https://issues-heroes-badge-zeta.vercel.app/api/health | jq
 }
 ```
 
-`degraded: true` means the badge still renders but moderation fell back to an empty
-pattern index, usually because `readme-SVG/Banned-words` was unreachable.
+`degraded: true` means moderation could not be fully loaded, usually because
+`readme-SVG/Banned-words` was unreachable. The SVG remains available, but unchecked
+names are withheld until a complete dictionary snapshot is available.
 
 ## Usage
 
@@ -310,8 +314,9 @@ And ensure the issue contains the `Valid` label.
 > [!NOTE]
 > Token values are trimmed and unquoted before use, so a secret pasted with a
 > trailing newline or wrapped in quotes still works. If GitHub rejects the token
-> with `401`, the request is repeated anonymously — a lower quota, but the badge
-> keeps rendering — and the fallback is written to the function log.
+> with `401` or reports that its quota is exhausted, the request is repeated
+> anonymously — a lower quota, but the badge keeps rendering — and the fallback
+> is written to the function log.
 > `/api/health` shows which of the two happened: `github.rateLimit.authenticated`
 > is `true` only when the deployment is really running on a token.
 

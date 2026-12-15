@@ -5,7 +5,7 @@ on:
     - cron: '0 3 * * 1'
   workflow_dispatch:
 
-permissions: read-all
+permissions: {}
 
 concurrency:
   group: sync-banned-words
@@ -21,9 +21,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          persist-credentials: true
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
 
       - name: Fetch dictionaries from the upstream repository
         env:
@@ -32,26 +33,38 @@ jobs:
           set -euo pipefail
           mkdir -p _hard_banned
 
-          # Only files that already live inside the directory are downloaded; the
-          # listing comes from the API so renames upstream are picked up as-is.
+          # The API listing supplies file names; paths are validated before use.
           gh api \
             "repos/readme-SVG/Banned-words/contents/Hard-Banned-words-list" \
             --jq '.[] | select(.type == "file" and (.name | endswith(".txt"))) | .name' \
           | while IFS= read -r file; do
+              case "$file" in ''|.|..|*/*|*\\*) echo 'Invalid dictionary filename' >&2; exit 1 ;; esac
+              encoded=$(jq -rn --arg file "$file" '$file | @uri')
               gh api \
-                "repos/readme-SVG/Banned-words/contents/Hard-Banned-words-list/${file}" \
+                "repos/readme-SVG/Banned-words/contents/Hard-Banned-words-list/${encoded}" \
                 --jq '.content' | base64 -d > "_hard_banned/${file}"
+              test -s "_hard_banned/${file}"
             done
 
       - name: Replace local dictionaries
         run: |
           set -euo pipefail
+          shopt -s nullglob
+          files=(_hard_banned/*.txt)
+          if (( ${#files[@]} == 0 )); then
+            echo 'No dictionaries were downloaded; keeping the existing files.' >&2
+            exit 1
+          fi
           find banned-words -maxdepth 1 -name '*.txt' -delete
-          cp _hard_banned/*.txt banned-words/
+          cp -- "${files[@]}" banned-words/
 
       - name: Commit changes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           set -euo pipefail
+          gh auth setup-git
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -- banned-words
@@ -62,4 +75,4 @@ jobs:
           fi
 
           git commit -m "chore: sync banned-word dictionaries"
-          git push origin HEAD
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
