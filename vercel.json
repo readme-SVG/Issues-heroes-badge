@@ -1,5 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }]
+    }
+  ],
   "rewrites": [
     {
       "source": "/",
@@ -12,6 +18,10 @@
     {
       "source": "/validator.js",
       "destination": "/docs/validator.js"
+    },
+    {
+      "source": "/validation.js",
+      "destination": "/docs/validation.js"
     },
     {
       "source": "/badge",

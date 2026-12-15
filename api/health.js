@@ -32,6 +32,7 @@ export default async function handler(req, res) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.setHeader('Allow', 'GET, HEAD');
     res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
     res.status(405).json({ error: 'Method Not Allowed' });
     return;
   }
@@ -50,7 +51,7 @@ export default async function handler(req, res) {
     sendJson(res, 500, {
       ok: false,
       target: { owner, repo },
-      errors: [`health: ${error instanceof Error ? error.message : String(error)}`],
+      errors: ['health: diagnostics could not be collected'],
     });
   }
 }

@@ -153,6 +153,22 @@ describe('selectBadgeEntries', () => {
       ['fine'],
     );
   });
+
+  test('skips entries without an identifiable author', () => {
+    const entries = selectBadgeEntries([
+      issue('<HeroeName|unknown>', { user: null }),
+      issue('<HeroeName|known>'),
+    ], { isBanned: () => false });
+    assert.deepEqual(entries.map((entry) => entry.name), ['known']);
+  });
+
+  test('uses stable fallback colours and fails closed without a moderation predicate', () => {
+    const issues = [issue('<HeroeName|Stable>')];
+    const first = selectBadgeEntries(issues, { isBanned: () => false });
+    const second = selectBadgeEntries(issues, { isBanned: () => false });
+    assert.deepEqual(first, second);
+    assert.deepEqual(selectBadgeEntries(issues), []);
+  });
 });
 
 describe('renderBadge', () => {
@@ -168,12 +184,20 @@ describe('renderBadge', () => {
   test('renders a safe error badge', () => {
     assert.ok(renderErrorBadge('a & b').includes('a &amp; b'));
   });
+
+  test('keeps default output stable and rejects unsafe colours at the rendering boundary', () => {
+    const entries = [{ name: 'safe', color: 'red;}</style><script>' }];
+    assert.equal(renderBadge(entries), renderBadge(entries));
+    assert.equal(renderBadge(entries).includes('<script>'), false);
+    assert.equal(renderBadge(entries).includes('red;'), false);
+  });
 });
 
 describe('escapeXml', () => {
   test('escapes entities and strips control characters', () => {
     assert.equal(escapeXml(`<&>"'\u0000`), '&lt;&amp;&gt;&quot;&apos;');
     assert.equal(escapeXml(undefined), '');
+    assert.equal(escapeXml('\uD800x\uFFFF😀'), 'x😀');
   });
 });
 
@@ -181,6 +205,8 @@ describe('pickFallbackColor', () => {
   test('maps randomness onto the palette', () => {
     assert.equal(pickFallbackColor(() => 0), '#3f88e6');
     assert.equal(pickFallbackColor(() => 0.999), '#f1fa8c');
+    assert.equal(pickFallbackColor(() => 1), '#f1fa8c');
+    assert.equal(pickFallbackColor(() => Number.NaN), '#3f88e6');
   });
 });
 
@@ -230,6 +256,8 @@ describe('readTarget', () => {
     assert.equal(readIdentifier('../etc/passwd', 'fallback'), 'fallback');
     assert.equal(readIdentifier('a/b', 'fallback'), 'fallback');
     assert.equal(readIdentifier('x'.repeat(101), 'fallback'), 'fallback');
+    assert.equal(readIdentifier('.', 'fallback'), 'fallback');
+    assert.equal(readIdentifier('..', 'fallback'), 'fallback');
     assert.equal(readIdentifier(42, 'fallback'), 'fallback');
   });
 });
@@ -253,6 +281,13 @@ describe('credential resolution', () => {
     process.env.GITHUB_TOKEN = "  ''  ";
     assert.equal(resolveToken(), null);
     assert.deepEqual(describeToken(), { configured: false, source: null });
+  });
+
+  test('ignores credentials containing header control characters', () => {
+    process.env.GH_TOKEN = 'bad\nheader';
+    process.env.GITHUB_TOKEN = 'ghp_valid';
+    assert.equal(resolveToken(), 'ghp_valid');
+    assert.deepEqual(describeToken(), { configured: true, source: 'GITHUB_TOKEN' });
   });
 });
 

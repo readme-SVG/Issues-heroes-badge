@@ -4,7 +4,7 @@ on:
   pull_request:
   workflow_dispatch:
 
-permissions: read-all
+permissions: {}
 
 concurrency:
   group: lint-${{ github.ref }}
@@ -20,14 +20,14 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
-          node-version: '20'
+          node-version: '24'
           cache: npm
 
       - name: Install dependencies
@@ -50,14 +50,20 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
 
       - name: Setup Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.11'
 
+      - name: Install Python dependencies
+        run: pip install --no-cache-dir -r requirements.txt
+
       - name: Compile the automation script
         run: python -m py_compile "trigger action/trigger_action.py"
+
+      - name: Run Python tests
+        run: python -m unittest discover -s test -p 'test_*.py'

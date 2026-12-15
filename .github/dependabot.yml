@@ -1,8 +1,6 @@
 version: 2
 
 updates:
-  # The automation script installs its packages inline in the workflow, so the
-  # only ecosystem with a manifest in this repository is npm.
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
@@ -11,6 +9,17 @@ updates:
       - "dependencies"
     groups:
       npm:
+        patterns:
+          - "*"
+
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    labels:
+      - "dependencies"
+    groups:
+      python:
         patterns:
           - "*"
 
