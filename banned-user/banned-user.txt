@@ -1,1 +1,2 @@
-test
+ostinua | 1
+test | 0
