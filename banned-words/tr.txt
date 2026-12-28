@@ -26,3 +26,162 @@ siktirir && siktirmez
 sıçmak
 taşa*
 yara*
+amci*
+4mc1*
+amına && koya*
+amina && koya*
+amına && koyd*
+amina && koyd*
+amını && sik*
+amini && sik*
+ananı && sik*
+anani && sik*
+ananın && amına*
+ananin && amina*
+ananı && avradını && sik*
+avradını && sik*
+avradini && sik*
+bacını && sik*
+bacini && sik*
+karını && sik*
+kızını && sik*
+soyunu && sopunu && sik*
+sülaleni && sik*
+götveren*
+gotveren*
+g0tv3r3n*
+g0tveren*
+göt && lalesi
+got && lalesi
+g0t && l4l3s1
+göt && deliği
+got && deligi
+göt && oğlanı
+got && oglani
+götünü && sik*
+gotunu && sik*
+götüne && koy*
+gotune && koy*
+götüne && girsin
+gotune && girsin
+götüne && sokayım
+gotune && sokayim
+götünü && başına && yıkarım
+götünü && yırtarım
+siktir*
+s1ktir*
+s1kt1r*
+s!ktir*
+siktirgit*
+s1ktirg1t*
+siktir && git
+siktir && ol && git
+siktir && lan
+siktir && boktan
+sikeyim && seni
+seni && sikeyim
+sikerim && seni
+seni && sikerim
+siktiğimin*
+siktigimin*
+s1kt1g1m*
+sik && kırığı
+sik && kafalı
+sik && suratlı
+sik && beyinli
+yarrak && kafalı*
+yarak && kafali*
+yarrak && ağızlı
+yarak && agizli
+yarrak && herif
+yarrak && gibi
+yarak && gibi
+yarrak && ye
+yarak && ye
+y4rr4k*
+y@rr@k*
+taşşak && geç*
+taşak && geç*
+taşşaklarımı && ye
+taşşaklarımı && yala
+orospu && çocuğu*
+orospu && cocugu*
+orospu && çocukları*
+orospu && evladı*
+orospu && karı*
+0r0spu && c0cugu*
+0r0spu*
+piç && kurusu*
+pic && kurusu*
+p1c && kurusu*
+kahpe && dölü
+kahpe && evladı*
+kahpe && çocuğu*
+kahpe*
+kahp3*
+kaltak*
+kalt4k*
+sürtük*
+surtuk*
+pezevenk*
+p3z3v3nk*
+ibne && evladı*
+ibne && misin
+puştluk*
+puşt && herif
+yavşak*
+yavsak*
+şerefsiz*
+serefsiz*
+şerefsiz && köpek
+serefsiz && kopek
+namussuz && herif
+haysiyetsiz*
+kancık && köpek
+kancik && kopek
+kaşar && herif
+döl && israfı
+dol && israfi
+it && oğlu && it
+itin && dölü
+köpoğlu && köpek
+köpek && soyu
+eşoğlu && eşek
+bok && çuvalı
+bok && kafalı*
+bok && suratlı
+bok && ye
+bokunda && boğul*
+geberesice*
+geberip && git
+gerizekalı*
+gerizekali*
+gerizekalı && mısın
+dangalak*
+budala*
+dalyarak*
+d4ly4r4k*
+tecavüzcü*
+tecavuzcu*
+tecavüz && etmek
+ırz && düşmanı
+cinsel && taciz
+sübyancı*
+subyanci*
+porno && film*
+porno && sitesi*
+porno && yıldızı*
+a.m.k
+o.ç
+g3b3r1p && g1t
+$3r3fs1z*
+s3r3fs1z*
+f*ck*
+fck*
+fuk*
+sh1t*
+b1tch*
+a55hole*
+kaşar && karı
+kaşar && kari
+ibne*

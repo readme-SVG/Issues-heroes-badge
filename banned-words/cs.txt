@@ -39,3 +39,129 @@ zkurvit
 zkurvysyn
 zmrd
 žrát
+kurv*
+zkurv*
+vykurv*
+chuj*
+píč*
+pič*
+pizd*
+prdel*
+prdn*
+prdoch*
+hovn*
+hovň*
+srač*
+sráč*
+sran*
+srát*
+mrd*
+jeb*
+vyjeb*
+zajeb*
+najeb*
+dojeb*
+odjeb*
+projeb*
+přejeb*
+ujeb*
+rozjeb*
+prc*
+šoust*
+soust*
+pích*
+pich*
+čurák*
+čurak*
+curak*
+kokot*
+kund*
+šulin*
+sulin*
+péro*
+pindík*
+hajzl*
+zmrd*
+mamrd*
+vypíčen*
+vypicen*
+koňomrd*
+oslošoust*
+debil*
+idiot*
+kretén*
+kreten*
+blb*
+hlupák*
+hlupak*
+tupc*
+pitom*
+magor*
+dement*
+retard*
+držk*
+dršťk*
+flundr*
+cour*
+děvk*
+devk*
+štětk*
+stetk*
+šlapk*
+slapk*
+buzn*
+teplouš*
+teplous*
+bordel*
+prostitut*
+zkurven*
+vyjeban*
+zajeban*
+najeban*
+dojeban*
+projeban*
+posran*
+vysran*
+nasran*
+zasran*
+do && prdele
+do && píči
+do && píče
+do && pice
+do && pici
+do && hajzlu
+do && řiti
+jdi && do && prdele
+jdi && do && píči
+jdi && do && hajzlu
+jdi && do && řiti
+táhni && do && prdele
+táhni && do && píči
+táhni && do && hajzlu
+jdi && do && pici
+tahni && do && prdele
+tahni && do && pici
+tahni && do && hajzlu
+do && prdele && s && tebou
+ty && kurvo
+kurva && drát
+kurva && fix
+polib && mi && prdel
+polib && mi && šulin
+vyliž && mi && prdel
+vyliž && píču
+vylíz && píču
+vyliz && picu
+vyliz && prdel
+polib && mi && sulin
+seru && na && tebe
+seru && na && vás
+jebat && na && to
+mrdat && na && to
+srát && na && to
+mám && v && píči
+mam && v && píči
+mám && to && u && prdele
+drž && piču
+drž && držku
+do && piče

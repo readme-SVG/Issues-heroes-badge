@@ -70,3 +70,180 @@
 후레아들
 후장
 희쭈그리
+씨발*
+씨팔*
+씨빨*
+씨붕*
+씨벌*
+씨부랄*
+씨부럴*
+개새끼*
+개자식*
+개자슥*
+개년*
+개놈*
+개지랄*
+개소리*
+개쓰레기*
+개호로*
+개좆*
+개보지*
+개씹*
+병신*
+븅신*
+빙신*
+미친놈*
+미친년*
+미친새끼*
+미친자식*
+또라이*
+찐따*
+호로자식*
+호로새끼*
+후레자식*
+후레놈*
+후레년*
+쌍놈*
+쌍년*
+쌍새끼*
+쌍자식*
+쓰레기새끼*
+인간쓰레기*
+인간말종*
+찌질이*
+찌질새끼*
+찌질년*
+찌질놈*
+지랄*
+엿먹어*
+엿이나먹어*
+엿이나드셔*
+좆같*
+좆병신*
+좆밥*
+좆까*
+좆물*
+좆빨*
+좆빠는*
+보지년*
+보지같*
+보짓물*
+씹새끼*
+씹년*
+씹놈*
+씹자식*
+씹할*
+씹보지*
+씹질*
+니미럴*
+니미랄*
+느금마*
+엠창*
+애미뒤진*
+애미창녀*
+니애미*
+걸레년*
+화냥년*
+갈보년*
+강간*
+윤간*
+성폭행*
+성추행*
+성희롱*
+변태새끼*
+변태놈*
+변태년*
+소아성애자*
+근친상간*
+음란물*
+매춘부*
+딸딸이*
+김치녀*
+된장녀*
+급식충*
+맘충*
+씨발 && 놈
+씨발 && 년
+씨발 && 새끼
+씨발 && 자식
+개 && 같은 && 년
+개 && 같은 && 놈
+개 && 같은 && 새끼
+미친 && 놈
+미친 && 년
+미친 && 새끼
+미친 && 자식
+애미 && 뒤진*
+애미 && 창녀
+니 && 애미 && 창녀
+보지 && 나 && 벌려
+좆 && 이나 && 빨아
+입 && 닥쳐*
+뒈져*
+뒤져라*
+죽여버린*
+ssibal*
+sipal*
+sibal*
+shibal*
+ss1b4l*
+ssib4l*
+gaesaekki*
+gae && saekki*
+gaejasik*
+gae && jasik*
+gaenyeon*
+gaenom*
+gaesori*
+byeongsin*
+byungsin*
+byungshin*
+b30ngs1n*
+by30ngs1n*
+jiral*
+jilal*
+jwat*
+jotgat*
+jotbbang*
+jotbbaeng*
+jotkkara*
+ssipnom*
+ssibnyun*
+ssib && saekki*
+nimeoryeol*
+nomerol*
+neugeumma*
+emchang*
+aemidoejin*
+aemi && doejin*
+aemichangnyeo*
+changnyeo*
+hwangnyeon*
+galbo*
+geollenyeon*
+michin && nom
+michin && nyeon
+michin && saekki
+ttorai*
+jjintta*
+jjijili*
+sseuregi && saekki*
+ingan && sseuregi*
+inganmaljong*
+dakchyeo*
+kkeojyeo*
+dwoejyeo*
+yeotmeogeo*
+yeot && meogeo*
+gangganbeom*
+seongpo*
+seongchuhaeng*
+seonghuirong*
+byeontae*
+maechunbu*
+f*ck*
+fck*
+fuk*
+sh1t*
+b1tch*
+a55hole*

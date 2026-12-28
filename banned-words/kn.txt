@@ -22,3 +22,142 @@
 ಸೂಳೆ*
 ಹಾರಾಮಿ
 ಹೆಂಡತಿ && ಮಗ
+ಸೂಳೆಮಗ*
+ಸೂಳೆ && ಮಗ*
+ಸೂಳೆಮುಂಡ*
+ಸೂಳೆ && ಮುಂಡ*
+ಸೂಳೆಗಿತ್ತಿ*
+ತಾಯಿಗೊಳಿ*
+ತಾಯಿ && ಮುಂಡ*
+ತಾಯಿ && ಸೂಳೆ*
+ಅಕ್ಕನ && ಸೂಳೆ*
+ಬೋಳಿಮಗ*
+ಬೋಳಿ && ಮಗ*
+ಬೋಳಿಮುಂಡ*
+ಬೋಳಿ && ಮುಂಡ*
+ಬೋಳಿಮಗಳ*
+ಸುಣ್ಣಮಗ*
+ಸುಣ್ಣ && ಮಗ*
+ಸುಣ್ಣಮುಂಡ*
+ಸುಣ್ಣ && ಮುಂಡ*
+ಸುಣ್ಣಿಮಗ*
+ಸುಣ್ಣಿಮುಂಡ*
+ಭೋಸಡಿಮಗ*
+ಭೋಸಡಿ && ಮಗ*
+ಭೋಸಡಿಮುಂಡ*
+ಭೋಸಡಿ && ಮುಂಡ*
+ಭೋಸಡಿಕೆ*
+ಭೋಸ್ಡಿ*
+ಕಾಮಿ && ಮಗ*
+ಕಾಮಿ && ಮುಂಡ*
+ಕುನ್ನಿ && ಮಗ*
+ಕುನ್ನಿ && ಮುಂಡ*
+ನಾಯಿಮಗ*
+ನಾಯಿ && ಮಗ*
+ನಾಯಿಮುಂಡ*
+ನಾಯಿ && ಮುಂಡ*
+ನಾಯಿ && ಬೊಳ್ಳಿ*
+ಹಂದಿಮಗ*
+ಹಂದಿ && ಮಗ*
+ಹಂದಿಮುಂಡ*
+ಹಂದಿ && ಮುಂಡ*
+ಬೇವರ್ಸಿ && ಮಗ*
+ಬೇವರ್ಸಿ && ಮುಂಡ*
+ನಾಲಾಯಕ್ && ಮಗ*
+ನಾಲಾಯಕ್ && ಮುಂಡ*
+ಹರಾಮಿ && ಮಗ*
+ಹರಾಮಿ && ಮುಂಡ*
+ವೇಶ್ಯಾ && ಮಗ*
+ವೇಶ್ಯಾ && ಮುಂಡ*
+ದರಿದ್ರ && ಮುಂಡ*
+ಕನಾಷ್ಟ && ಮುಂಡ*
+ತಿಕ && ಮುಂಡ*
+ತಿಕ && ಮಗ*
+ತಿಕಾ && ಉಣ್ಣು*
+ತಿಕ && ಚೀಪು*
+ಗುದ && ಮುಂಡ*
+ಗುದ && ಮಗ*
+ಗುದ && ತಿಕ*
+ಗುದ && ಸೂಳೆ*
+ನಿನ್ನ && ಅಮ್ಮನ && ತಿಕ*
+ನಿನ್ನನ್ && ತಿಕ*
+ನಿನ್ನನ್ನು && ತಿಕ*
+ಸಾಯಿ && ಮುಂಡ*
+ಸಾಯಿ && ಮಗ*
+ಸತ್ತು && ಹೋಗು*
+ತೊಲಗು && ಮುಂಡ*
+ತೊಲಗು && ಮಗ*
+ಅಶ್ಲೀಲ && ವಿಡಿಯೋ*
+ಅತ್ಯಾಚಾರ && ಮಾಡುತ್ತೇನೆ*
+ಲೈಂಗಿಕ && ಕಿರುಕುಳ*
+ಲೈಂಗಿಕ && ದೌರ್ಜನ್ಯ*
+soolemaga*
+soole && maga*
+soolemunde*
+soole && munde*
+soolegitti*
+tayigoli*
+tayi && goli*
+tayi && munde*
+tayi && soole*
+bolimaga*
+boli && maga*
+bolimunde*
+boli && munde*
+sunnamaga*
+sunna && maga*
+sunnamunde*
+sunna && munde*
+bhosadimaga*
+bhosadi && maga*
+bhosadimunde*
+bhosadi && munde*
+bhosadike*
+bhosdi*
+kami && magane*
+kami && munde*
+kunni && magane*
+kunni && munde*
+naayi && magane*
+naayi && munde*
+handi && magane*
+handi && munde*
+bevarsi && magane*
+bevarsi && munde*
+nalayak && magane*
+harami && magane*
+veshya && magane*
+veshya && munde*
+daridra && munde*
+tika && munde*
+tika && magane*
+tika && unnu*
+tika && cheepu*
+guda && munde*
+guda && magane*
+guda && tika*
+guda && soole*
+ninna && amman && tika*
+ninnan && tika*
+ninnannu && tika*
+saayi && munde*
+saayi && magane*
+sathu && hogu*
+tholagu && munde*
+atyaachari*
+atyaachara*
+ashleel && video*
+s00l3m4g4*
+s00l3m4nd3*
+b0l1m4g4*
+b0l1m4nd3*
+sunn4m4g4*
+bh0s4d1m4g4*
+t4y1g0l1*
+b3v4rs1*
+f*ck*
+fck*
+fuk*
+sh1t*
+b1tch*
+a55hole*

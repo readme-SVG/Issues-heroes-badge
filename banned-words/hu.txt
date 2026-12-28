@@ -23,3 +23,162 @@ pof*
 punci*
 segg*
 sza*
+kurva && anyád
+kurva && anyad
+kurva && anyádat
+kurva && anyadat
+kurva && anyádba
+kurva && anyadba
+kurvanyád*
+kurvanyad*
+bassza && meg && a && kurva && anyád
+bassza && meg && a && kurva && anyad
+baszd && meg && a && kurva && anyád
+baszd && meg && a && kurva && anyad
+bassza && meg && az && anyád
+bassza && meg && az && anyad
+bassza && meg && az && anyádat
+bassza && meg && az && anyadat
+bazd && meg
+baszd && meg
+bassza && meg
+bazmeg*
+bazdmeg*
+baszdmeg*
+basszameg*
+bassza && meg && a && picsába
+bassza && meg && a && picsaba
+bassza && meg && a && faszomba
+bassza && meg && a && fejed
+bassza && szét
+baszom && a && kurva && anyád
+baszom && a && kurva && anyad
+baszom && az && anyád
+baszom && az && anyad
+bekaphatod && a && faszom
+szopd && le && a && faszom
+szopd && le && a && faszomat
+kiszophatod && a && faszom
+nyald && ki && a && seggem
+nyalj && ki && a && seggem
+húzz && a && picsába
+huzz && a && picsaba
+húzz && a && faszomba
+huzz && a && faszomba
+menj && a && picsába
+menj && a && picsaba
+menj && a && faszomba
+menj && a && kurva && anyádba
+menj && a && kurva && anyadba
+takarodj && a && picsába
+takarodj && a && picsaba
+takarodj && a && kurva && anyádba
+dögölj && meg
+dogolj && meg
+rohadj && meg
+rohadj && meg && a && picsában
+rohadt && kurva
+budos && kurva
+rohadt && geci
+rohadt && fasz
+rohadt && köcsög
+rohadt && buzi
+rohadt && hülye
+rohadt && barom
+faszfej*
+faszkalap*
+faszszopó*
+faszszopo*
+faszpörgettyű*
+faszparaszt*
+faszarc*
+gecilád*
+gecilad*
+gecifej*
+geciképű*
+gecikepu*
+köcsögfej*
+köcsögarc*
+buzeráns*
+buzerans*
+ribanc*
+ringyó*
+lotyó*
+szajha*
+kurválkod*
+kurvalkod*
+szarházi*
+szarhazi*
+szarzsák*
+szarzsak*
+szaralak*
+szarember*
+szarjankó*
+szarjanko*
+szarkupac*
+seggfej*
+seggnyaló*
+seggnyalo*
+seggdugasz*
+seggarc*
+segglyuk*
+pöcsfej*
+picsafej*
+tökfilkó*
+tokfilko*
+balfaszt*
+hülyegyerek*
+hülye && fasz
+hülye && kurva
+hülye && geci
+hülye && picsa
+hülye && barom
+hülye && seggfej
+idióta && barom
+fogyatékos*
+fogyatekos*
+nyomoronc*
+nyomorék*
+kretén*
+debilis*
+elmebeteg*
+rohadék*
+rohadek*
+genyó*
+genyo*
+tróger*
+troger*
+segghülye*
+segghulye*
+seggbekúr*
+seggbekur*
+fasiszt*
+k*rv@*
+kurv4*
+f4sz*
+f@sz*
+g3c1*
+k0cs3g*
+b4zm3g*
+p1cs4*
+s3ggf3j*
+sz4rh4z1*
+f*ck*
+fck*
+fuk*
+sh1t*
+b1tch*
+a55hole*
+büdös && kurva
+kurva*
+kurv*
+köcsög*
+kocseg*
+buzi*
+picsa*
+basz*
+pocs*
+pina*
+hülye*
+hulye*
+barom*

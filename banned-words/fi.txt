@@ -128,3 +128,183 @@ vitun
 vitusti
 vituttaa
 vitutus
+vittu*
+vittupää*
+vittupaa*
+vittunaam*
+vittukas*
+vittusaatan*
+v1ttu*
+v!ttu*
+paskapää*
+paskapaa*
+paskanaam*
+paskantaj*
+paskiai*
+paskahousu*
+paskalort*
+paskaläj*
+paskalaj*
+paskamato*
+paskasakk*
+paskasik*
+paskatukk*
+paskavittu*
+kusipää*
+kusipaa*
+kusipait*
+kusipäis*
+kusimutteri*
+kusimuler*
+kyrpänaam*
+kyrpanaam*
+kyrpäpää*
+kyrpapaa*
+kyrpäotsa*
+kyrpäjyr*
+kyrpäkalu*
+kyrpäpott*
+mulkkunaam*
+mulkkupää*
+mulkkupaa*
+mulkvist*
+mulker*
+huoramai*
+huorapuk*
+huoranpenik*
+huoranpentu*
+huoranvit*
+huorintekij*
+horonpenik*
+horonpentu*
+nussij*
+nussint*
+persereik*
+persläp*
+perslap*
+persvak*
+perseennuol*
+kullinaam*
+kullipää*
+kuller*
+kullinlutkutt*
+hinttimäis*
+homppel*
+idiootti*
+dille*
+debili*
+retard*
+vajakki*
+vajaaälyi*
+torspo*
+tomppel*
+pölhö*
+polho*
+mätisäkk*
+matisakk*
+pökäle*
+pokale*
+äpärä*
+apara*
+äpäre*
+pask && idiootti
+paskan && idiootti
+paskan && huora
+paskan && nisti
+paskan && spurgu
+paskan && mulkku
+paskan && kusipää
+paskan && äpärä
+vitun && idiootti
+vitun && paska
+vitun && huora
+vitun && läski
+vitun && homo
+vitun && hintti
+vitun && mulkku
+vitun && kusipää
+vitun && pelle
+vitun && sika
+vitun && lehmä
+vitun && apina
+vitun && äpärä
+vitun && vatipää
+vitun && kallu
+vitun && urpo
+vitun && tampio
+vitun && tollo
+vitun && juntti
+vitun && mulkero
+vitun && paskiainen
+saatanan && idiootti
+saatanan && paska
+saatanan && huora
+saatanan && läski
+saatanan && homo
+saatanan && mulkku
+saatanan && kusipää
+saatanan && pelle
+saatanan && sika
+saatanan && äpärä
+saatanan && vatipää
+saatanan && urpo
+saatanan && tampio
+saatanan && tunari
+haista && vittu
+haista && paska
+haista && kyrpä
+haista && home
+haista && pitkä && vittu
+vedä && vittu && päähäsi
+vedä && käteen
+vedä && käteen && paska
+suksi && vittuun
+suksi && helvettiin
+suksi && kuuseen && paska
+painu && vittuun
+painu && helvettiin
+painu && hiiteen
+painu && kuuseen
+tapa && itsesi
+tapa && itsesäsi
+hirtä && itsesi
+tukehdu && paskaan
+nuole && mun && munaa
+ime && munaa
+ime && kyrpää
+ime && vittua
+kuole && pois
+p4sk4*
+p@sk@*
+h0ra*
+kyrp4*
+mu1kku*
+kus1p4@*
+nuss1*
+s4atan4*
+p3rk3l3*
+h3lv3tt1*
+1d100tt1*
+r3t4rd1*
+f*ck*
+fck*
+fuk*
+sh1t*
+b1tch*
+a55hole*
+pask*
+huora*
+kyrp*
+mulkku*
+nussi*
+natsi*
+spurgu*
+nisti*
+läski*
+hintti*
+alfred && nussi
+juosten && kustu
+kuin && esterin && perseestä
+nuolla && persettä
+perseet && olalla
+vetää && käteen

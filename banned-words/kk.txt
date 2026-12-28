@@ -134,3 +134,123 @@
 шшс
 япты
 яптываймайттың && баласы
+қот@қ*
+тасақ*
+көтб@с*
+б0қ*
+амың*
+амын*
+қатын*
+қаңғы*
+салдақ*
+жезөкше*
+оңбағ*
+сұмыр*
+сұмпай*
+ақымақ*
+топас*
+мисыз*
+бассыз*
+надан*
+сүмелек*
+қортық*
+жалақор*
+құтыр*
+құры*
+итбас*
+итқұс*
+итмұрын*
+итжемес*
+итжегі*
+шошқа*
+доңыз*
+есек*
+сиыр*
+сука*
+сучк*
+пидор*
+пидорас*
+долбоеб*
+уеб*
+мудак*
+мудақ*
+ганд*
+бляд*
+шлюх*
+простит*
+дебил*
+дегенер*
+идиот*
+кретин*
+педофил*
+зоофил*
+порн*
+онан*
+qotaq*
+tasaq*
+qatyn*
+qangy*
+saldaq*
+zhezekshe*
+onbagh*
+sumyr*
+aqymaq*
+topas*
+misyz*
+nadan*
+sumelek*
+qutyr*
+jalap*
+sorgh*
+blyad*
+pidor*
+pidar*
+mudak*
+gandon*
+shlyuh*
+prostitut*
+debil*
+idiot*
+porn*
+қотаққа && сігейін
+көтіңді && сігейін
+көтіңе && боқ
+көтіңе && кірсін
+атаңды && сігейін
+анаңның && көтіне
+шешеңнің && көтіне
+аузыңды && жап
+қотағыңды && жеме
+ит && баласы
+шошқа && баласы
+есек && баласы
+сиыр && баласы
+құтырған && ит
+құтырып && кет
+жоғалт && көзіңді
+qotaqqa && sigeyin
+kotinge && sigeyin
+kotingdi && sigeyin
+kotinge && qotaq
+kotinge && boq
+amyn && sigeyin
+ananyn && amyn
+sheshennin && amyn
+anangdy && sigeyin
+sheshengdi && sigeyin
+kotingdi && ayiram
+kotingdi && zhyrtam
+auzynga && boq
+auzynga && qotaq
+auzyngdy && zhap
+qotaghymdy && zheme
+qotaghymdy && sor
+tasaghymdy && sor
+qotaq && zhe
+boq && zhe
+it && balasy
+ittin && balasy
+shoshqa && balasy
+esek && balasy
+qutyrghan && it
+zhoghalt && kozingdi
